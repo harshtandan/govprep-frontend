@@ -1,1 +1,1 @@
-# govprep-frontend
+# government-prep-app-frontend
